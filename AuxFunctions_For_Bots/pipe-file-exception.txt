@@ -1,0 +1,66 @@
+Ignoring exception in command → wiggle:
+Traceback (most recent call last):
+  File "C:\Users\bhave\AppData\Local\Programs\Python\Python39\lib\site-packages\discord\ext\commands\core.py", line 85, in wrapped
+    ret = await coro(*args, **kwargs)
+  File "C:\Users\bhave\Documents\Visual Studio 2019 Community\Projects\MY_BOTS\Common_as_Extention\Common_as_Extention.py", line 19, in wiggle
+    await send_normal(ctx.channel, s, allowed_mentions=discord.AllowedMentions.none())
+NameError: name 'send_normal' is not defined
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\bhave\AppData\Local\Programs\Python\Python39\lib\site-packages\discord\ext\commands\bot.py", line 939, in invoke
+    await ctx.command.invoke(ctx)
+  File "C:\Users\bhave\AppData\Local\Programs\Python\Python39\lib\site-packages\discord\ext\commands\core.py", line 863, in invoke
+    await injected(*ctx.args, **ctx.kwargs)
+  File "C:\Users\bhave\AppData\Local\Programs\Python\Python39\lib\site-packages\discord\ext\commands\core.py", line 94, in wrapped
+    raise CommandInvokeError(exc) from exc
+discord.ext.commands.errors.CommandInvokeError: Command raised an exception: NameError: name 'send_normal' is not defined
+
+
+
+-----------------------------------------------------------------------------------------------------------------------
+                                        ━━┳━━ ━━┳━━ ━━┳━━     ┌─╮   ┏━━┓  ━━┳━━
+                                          ┃     ┃     ┃   ━━━ ┢━┵╮  ┃  ┃    ┃  
+                                          ┃     ┃     ┃       ┗━━┙  ┗━━┛    ┃  
+-----------------------------------------------------------------------------------------------------------------------
+Ignoring exception in command → wiggle:
+Traceback (most recent call last):
+  File "C:\Users\bhave\Documents\Visual Studio 2019 Community\Projects\MY_BOTS\Common_as_Extention\Common_as_Extention.py", line 21, in wiggle
+    await ctx.message.delete()
+  File "C:\Users\bhave\AppData\Local\Programs\Python\Python39\lib\site-packages\discord\message.py", line 1022, in delete
+    await self._state.http.delete_message(self.channel.id, self.id)
+  File "C:\Users\bhave\AppData\Local\Programs\Python\Python39\lib\site-packages\discord\http.py", line 248, in request
+    raise Forbidden(r, data)
+discord.errors.Forbidden: 403 Forbidden (error code: 50013): Missing Permissions
+-----------------------------------------------------------------------------------------------------------------------
+-----------------------------------------------------------------------------------------------------------------------
+                                            ┃  ┃ ━━┳━━    ┌─╮   ┏━━┓  ━━┳━━
+                                            ┃  ┃   ┃   ━━ ┢━┵╮  ┃  ┃    ┃  
+                                            ┗━━┛   ┃      ┗━━┙  ┗━━┛    ┃  
+-----------------------------------------------------------------------------------------------------------------------
+Ignoring exception in on_raw_message_edit:
+Traceback (most recent call last):
+  File "C:\Users\bhave\Documents\Visual Studio 2019 Community\Projects\MY_BOTS\UT_BOT\UT_BOT.py", line 298, in on_raw_message_edit
+    if not await message_mod_check(await (await bot.fetch_channel(payload.channel_id)).fetch_message(payload.message_id), 'on_raw_message_edit'):
+  File "C:\Users\bhave\AppData\Local\Programs\Python\Python39\lib\site-packages\discord\abc.py", line 1131, in fetch_message
+    data = await self._state.http.get_message(channel.id, id)
+  File "C:\Users\bhave\AppData\Local\Programs\Python\Python39\lib\site-packages\discord\http.py", line 250, in request
+    raise NotFound(r, data)
+discord.errors.NotFound: 404 Not Found (error code: 10008): Unknown Message
+-----------------------------------------------------------------------------------------------------------------------
+-----------------------------------------------------------------------------------------------------------------------
+                                        ━━┳━━ ━━┳━━ ━━┳━━     ┌─╮   ┏━━┓  ━━┳━━
+                                          ┃     ┃     ┃   ━━━ ┢━┵╮  ┃  ┃    ┃  
+                                          ┃     ┃     ┃       ┗━━┙  ┗━━┛    ┃  
+-----------------------------------------------------------------------------------------------------------------------
+Ignoring exception in command → wiggle:
+Traceback (most recent call last):
+  File "C:\Users\bhave\Documents\Visual Studio 2019 Community\Projects\MY_BOTS\Common_as_Extention\Common_as_Extention.py", line 21, in wiggle
+    await ctx.message.delete()
+  File "C:\Users\bhave\AppData\Local\Programs\Python\Python39\lib\site-packages\discord\message.py", line 1022, in delete
+    await self._state.http.delete_message(self.channel.id, self.id)
+  File "C:\Users\bhave\AppData\Local\Programs\Python\Python39\lib\site-packages\discord\http.py", line 248, in request
+    raise Forbidden(r, data)
+discord.errors.Forbidden: 403 Forbidden (error code: 50013): Missing Permissions
+-----------------------------------------------------------------------------------------------------------------------

@@ -1,0 +1,1 @@
+('([^0-9a-z]+?|^|$)f([^0-9a-z]+?)*?ing([^0-9a-z]+?|^|$)', '"f*ing" [may not be * but some other puncuation, or lack thereof, implying "fucking"', 5.0)

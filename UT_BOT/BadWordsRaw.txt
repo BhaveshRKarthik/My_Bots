@@ -1,0 +1,4 @@
+('([^0-9a-z]+?|^|$)what the([^0-9 a-z]+|$)', '"what the-", implying "fuck" afterwards', 9.0)
+('([^0-9a-z]+?|^|$)what th([^0-9 a-z]+|$)', '"what th-", implying "fuck" afterwards', 8.0)
+('([^0-9a-z]+?|^|$)what the f([^0-9 a-z]+|$)', '"what the f", implying "fuck" afterwards', 8.0)
+('([^0-9a-z]+?|^|$)f([^0-9a-z]+?)*?ing([^0-9a-z]+?|^|$)', '"f*ing" [may not be * but some other puncuation, or lack thereof, implying "fucking"', 5.0)

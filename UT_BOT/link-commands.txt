@@ -1,0 +1,5 @@
+['https://media.discordapp.net/attachments/812634227455033365/822688831668879390/ezgif.com-gif-maker_1.gif', {'name': 'hate-sst', 'aliases': ['ssss-ssss-tiii', 'ssss-ssss-tttt', 'sst', 'ssssssssttttaaaayyyyyy']}]
+['https://media1.tenor.com/images/e884f717b42f78f0792d914117cd010d/tenor.gif?itemid=9442662', {'name': 'hello-there', 'aliases': ['hello', 'hllo', 'helllloooo-theeerrreee']}]
+['https://media.tenor.com/images/afd0f1b48b5449fcb9e79c3a9628a192/tenor.gif', {'name': 'mindblown', 'aliases': ['mind-blown']}]
+['https://media.tenor.com/images/5fc7ed4923f7f8693d4381e429e19f0b/tenor.gif', {'name': 'mooo', 'aliases': ['moo', 'moooo', 'mooooo']}]
+['https://cdn.discordapp.com/attachments/829612640983711784/833719033315721338/slap.png', {'name': 'soda-routine', 'aliases': ['dadda-routine', 'hate-bhavesh']}]
